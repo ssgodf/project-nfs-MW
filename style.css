@@ -11,7 +11,6 @@ body
       background-color:black;
       color:white;
 }
-
 p, h2
 {
       font-family:"Teko", Arial;
@@ -40,7 +39,7 @@ h1
       font-family:"Matura MT Script Capitals", cursive;
 }
 
-/* кнопки справа, всегда на месте */
+/* buttons --------------------------------------------   */
 .pogas
 {
       position:fixed;
@@ -72,20 +71,40 @@ h1
 {
       background-color:lightgray;
 }
-
+ /* -----------------------------------------  */
 .image img {
     width: 1000px;
     height: auto;
     display: block;
     margin: 20px auto;
 }
+
 .bloks
 {
       padding:100px 40px 40px 40px;
 }
+
+/* texts                     --------------------------  */
 .text1 {
+      font-size: 28px;
+
+}
+.text2 {
+      font-size: 30px;
+      padding:20px;
+      text-align: left;
+}
+.text3 {
       font-size: 20px;
 }
+.text4 {
+      font-size: 20px;
+}
+.text5 {
+      font-size: 20px;
+}
+
+/* images            ----------------  */
 .images1 {
     display: flex;
     width: 100%;
@@ -98,9 +117,60 @@ h1
     height: 220px;
     object-fit: cover;
 }
+.images2 {
+    display: flex;
+    width: 100%;
+    gap: 15px;
+}
+
+.images2 img {
+    flex: 1;
+    min-width: 0;
+    height: 220px;
+    object-fit: cover;
+}
+.images3 {
+    display: flex;
+    width: 100%;
+    gap: 15px;
+}
+
+.images3 img {
+    flex: 1;
+    min-width: 0;
+    height: 220px;
+    object-fit: cover;
+}
+.images4 {
+    display: flex;
+    width: 100%;
+    gap: 15px;
+}
+
+.images4 img {
+    flex: 1;
+    min-width: 0;
+    height: 220px;
+    object-fit: cover;
+}
+.images5 {
+    display: flex;
+    width: 100%;
+    gap: 15px;
+}
+
+.images5 img {
+    flex: 1;
+    min-width: 0;
+    height: 220px;
+    object-fit: cover;
+}
+
+/* table         -------------              */
 table
 {
       border-collapse:collapse;
+      font-size:28px;
 }
 
 td
@@ -125,7 +195,6 @@ hr
       flex:1;
 }
 
-/* закруглённый прямоугольник над таблицей */
 .nosaukums
 {
       padding:20px;
@@ -149,4 +218,40 @@ th
       background-color:white;
       color:black;
       font-family:"Agency FB", Arial;
+}
+.tabula td img
+{
+      display:block;
+      width:140px;
+      max-width:100%;
+      height:auto;
+}
+
+.gallery
+{
+    display:flex;
+    width:calc(100% - 80px);
+    margin:20px auto;
+    gap:15px;
+    flex-wrap:wrap;
+}
+.gallery img
+{
+    flex:1 1 160px;
+    min-width:0;
+    height:220px;
+    object-fit:cover;
+}
+
+/* для себя --------------------------------- */   
+
+@media (max-width:900px)
+{
+    .rinda { flex-wrap:wrap; }
+    .tabula { flex:1 1 280px; }
+}
+@media (max-width:600px)
+{
+    .gallery { width:calc(100% - 32px); }
+    .gallery img { flex-basis:calc(50% - 15px); }
 }
